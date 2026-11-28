@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffafcc,50:cdb4db,100:bde0fe&height=210&section=header&text=Maroua%20Cerine%20Chelabi&fontSize=44&fontColor=6a1b4d&fontAlignY=36&desc=%E2%9C%A8%20Computer%20Vision%20%C2%B7%20Medical%20Imaging%20%C2%B7%20Deep%20Learning%20%E2%9C%A8&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=22&pause=1200&color=D63384&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Maroua+%F0%9F%8C%B8;I+segment+brain+vessels+in+3D+CTA+%F0%9F%A7%A0%F0%9F%A9%B8;nnU-Net+%C2%B7+SwinUNETR+%C2%B7+MONAI+%C2%B7+PyTorch+%F0%9F%8E%80;Looking+for+a+PhD+in+computer+vision+(2027)+%E2%9C%A8" alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=22&pause=1200&color=D63384&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Maroua Cerine+%F0%9F%8C%B8;I+segment+brain+vessels+in+3D+CTA+%F0%9F%A7%A0%F0%9F%A9%B8;nnU-Net+%C2%B7+SwinUNETR+%C2%B7+MONAI+%C2%B7+PyTorch+%F0%9F%8E%80;Looking+for+a+PhD+in+computer+vision+(2027)+%E2%9C%A8" alt="typing"/>
 
 <p>
   <a href="mailto:chelabimaroua@gmail.com"><img src="https://img.shields.io/badge/Email-chelabimaroua%40gmail.com-ff69b4?style=for-the-badge&logo=gmail&logoColor=white"/></a>
