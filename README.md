@@ -16,7 +16,7 @@
 
 ### 🌸 About me
 
-- 🎓 **M1 Signal & Image Processing** at **Aix-Marseille Université** · Master's in **Big Data Analytics** (ESST, Algiers) — ranked **1st of my class**
+- 🎓 ** Signal & Image Processing** at **Aix-Marseille Université** · Master's in **Big Data Analytics** (ESST, Algiers) — ranked **1st of my class**
 - 🧠 Research intern at the **Surgical Vision Lab, Brigham and Women's Hospital – Harvard Medical School**: deep learning segmentation of cerebral arteries from CTA
 - 🔬 Research interests: **medical image segmentation**, 3D CNNs & transformers, vascular imaging and data-efficient vision
 - 🌱 Currently learning: topology-aware losses and foundation models for medical imaging
